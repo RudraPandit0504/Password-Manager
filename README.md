@@ -47,11 +47,9 @@ Password-Manager/
 
 ## 🖥️ GUI Preview
 
-> *(Optional: Add screenshots of your application's interface here)*  
-> Example:
-> ```
-> ![Password Manager GUI](assets/screenshot.png)
-> ```
+
+<img width="1774" height="1142" alt="image" src="https://github.com/user-attachments/assets/3d031e9d-6357-4818-9e71-d7f7d460a02c" />
+
 
 ---
 
